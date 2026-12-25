@@ -1,0 +1,21 @@
+{
+  "packages": [
+    "packages/*"
+  ],
+  "version": "5.9.2",
+  "command": {
+    "version": {
+      "conventionalCommits": true,
+      "createRelease": "github",
+      "message": "chore(release): %s [skip ci]"
+    },
+    "publish": {
+      "assets": []
+    }
+  },
+  "ignoreChanges": [
+    "**/tests/**",
+    "**/*.md"
+  ],
+  "npmClient": "yarn"
+}
