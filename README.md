@@ -1,4 +1,6 @@
 > **Code review sandbox.** This repository holds snapshots of [MikroORM](https://github.com/mikro-orm/mikro-orm), the open-source TypeScript ORM by Martin Adámek and contributors, used under its MIT licence (see LICENSE). It is not affiliated with or endorsed by the MikroORM project. Please report issues and send contributions upstream, not here.
+>
+> Results and answer key of the code review test: [RESULTS.md](RESULTS.md). Mistakes in the test: https://github.com/rajeshdavidbabu/ledgerlite-demo/issues
 
 <h1 align="center">
   <a href="https://mikro-orm.io"><img src="https://raw.githubusercontent.com/mikro-orm/mikro-orm/master/docs/static/img/logo-readme.svg?sanitize=true" alt="MikroORM" /></a>
